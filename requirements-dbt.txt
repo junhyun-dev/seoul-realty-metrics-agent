@@ -1,0 +1,5 @@
+# dbt · 지표 층(MetricFlow) — 2026-11-28 이 버전으로 돌아감(../.venv-dbt)
+dbt-core==1.12.7
+dbt-postgres==1.11.0
+dbt-metricflow==0.16.0
+metricflow==0.214.0

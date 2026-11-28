@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 732" width="1000" height="732" font-family="Pretendard, Inter, 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif" role="img" aria-labelledby="t d"><title id="t">결국 질문 하나를 두 길로 답하게 하고 원본에서 직접 센 답과 맞대서 맞힌 비율 · 틀린 이유를 표로 내면 끝이에요</title><desc id="d">결국 질문 하나를 두 길로 답하게 하고 원본에서 직접 센 답과 맞대서 맞힌 비율 · 틀린 이유를 표로 내면 끝이에요. 서울 아파트 · 연립다세대 매매 112,480건 위에서 「2026년 6월 서초구 아파트 평당가 중앙값」 질문이 표 보고 SQL 쓰기 · 지표 층으로 묻기 두 길과 원본 직접 셈을 지나 끝 표의 한 행이 되는 모습.</desc><rect x="0.5" y="0.5" width="999" height="732" rx="12" fill="#FFFFFF" stroke="#D1D6DB"/><rect x="24" y="22" width="277.7" height="22.5" rx="6" fill="#E8F3FF"/>
+<text x="33.0" y="37.0" font-size="11.5" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">그림 1 · 목표 — 질문 하나가 끝 표의 한 행이 되기까지</text>
+<text x="24.0" y="84.0" font-size="16" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">결국</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">질문</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">하나를</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">두</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">길로</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">답하게</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">하고</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">원본에서</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">직접</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">센</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">답과</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">맞대서</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">맞힌</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">비율</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">·</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">틀린</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">이유를</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">표로</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">내면</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">끝이에요</tspan></text>
+<text x="24.0" y="110.0" font-size="10" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">결과를 보기 전에 끝을 정해 둬요(docs/goal.md) · 데이터: 서울 아파트 71,707건 · 연립다세대 40,773건 매매 · 2025-10 ~ 2026-09 계약 · 2026-11-22에 받은 판 ●</text>
+<rect x="24.0" y="139.0" width="168.0" height="300.0" rx="8" fill="none" stroke="#B0B8C1" stroke-width="1.2"/>
+<text x="34.0" y="159.0" font-size="11.2" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">① 묻는다</text>
+<text x="34.0" y="175.0" font-size="9.2" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">가상 부동산 분석가</text>
+<text x="34.0" y="197.0" font-size="10.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">「2026년 6월 서초구 아파트</text>
+<text x="34.0" y="212.5" font-size="10.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">평당가 중앙값이 얼마예요?」</text>
+<text x="34.0" y="236.0" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">질문 묶음의 한 줄이에요. 같은 질문을</text>
+<text x="34.0" y="249.5" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">두 길(가 · 나)로 보내요.</text>
+<text x="34.0" y="273.0" font-size="8.4" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">정확히: 한국어 질문 · 범위 안 · 모호 ·</text>
+<text x="34.0" y="285.0" font-size="8.4" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">범위 밖으로 나눠요. 만들 때 보는 것과</text>
+<text x="34.0" y="297.0" font-size="8.4" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">끝에만 여는 것을 따로 둬요</text>
+<rect x="218.0" y="139.0" width="300.0" height="92.0" rx="8" fill="none" stroke="#B0B8C1" stroke-width="1.0" stroke-dasharray="5 4"/>
+<text x="228.0" y="158.0" font-size="10.8" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">(가) 표 보고 SQL 쓰기</text>
+<text x="228.0" y="175.0" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">모델이 표 설명을 읽고 SQL을 직접 써요. 해제 거래 빼기 · 중앙값 · 전용</text>
+<text x="228.0" y="188.5" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">3.3㎡ 환산을 모델이 매번 기억해야 해요.</text>
+<text x="228.0" y="206.0" font-size="8.2" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">정확히: text-to-SQL · 지표 층과 같은 gold 표 넷 · 비교 기준선</text>
+<line x1="193.0" y1="185.0" x2="217.0" y2="185.0" stroke="#B0B8C1" stroke-width="1.3"/>
+<path d="M211.6,187.6 L217.0,185.0 L211.6,182.4" fill="none" stroke="#B0B8C1" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="218.0" y="243.0" width="300.0" height="92.0" rx="8" fill="none" stroke="#3182F6" stroke-width="1.5"/>
+<text x="228.0" y="262.0" font-size="10.8" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">(나) 지표 층으로 묻기</text>
+<text x="228.0" y="279.0" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">「평당가 중앙값」을 이름 하나로 한 번 적어 두고 에이전트는 지표 이름</text>
+<text x="228.0" y="292.5" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">· 나눌 칸(구 · 월) · 거를 조건만 골라요. SQL은 지표 층이 만들어요.</text>
+<text x="228.0" y="306.0" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">정의에 없으면 멈춰요.</text>
+<text x="228.0" y="323.5" font-size="8.2" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">정확히: MetricFlow 지표 · 차원 · 도구 부르기(MCP)</text>
+<line x1="193.0" y1="289.0" x2="217.0" y2="289.0" stroke="#B0B8C1" stroke-width="1.3"/>
+<path d="M211.6,291.6 L217.0,289.0 L211.6,286.4" fill="none" stroke="#B0B8C1" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="218.0" y="347.0" width="300.0" height="92.0" rx="8" fill="none" stroke="#191F28" stroke-width="1.0"/>
+<text x="228.0" y="366.0" font-size="10.8" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">② 원본에서 직접 센다 — 기대 답</text>
+<text x="228.0" y="383.0" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">파이썬이 원본 XML을 그대로 읽어요. 서초구 · 6월 계약 202건에서</text>
+<text x="228.0" y="396.5" font-size="9.2" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">해제 11건을 빼고 평당가 중앙값 = 8,306만 원.</text>
+<text x="228.0" y="414.0" font-size="8.2" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">정확히: dbt · SQL을 안 거침 · check/cross_check.py를 넓힘 ●</text>
+<line x1="193.0" y1="393.0" x2="217.0" y2="393.0" stroke="#B0B8C1" stroke-width="1.3"/>
+<path d="M211.6,395.6 L217.0,393.0 L211.6,390.4" fill="none" stroke="#B0B8C1" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="519.0" y1="185.0" x2="543.0" y2="185.0" stroke="#B0B8C1" stroke-width="1.3"/>
+<path d="M537.6,187.6 L543.0,185.0 L537.6,182.4" fill="none" stroke="#B0B8C1" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="519.0" y1="289.0" x2="543.0" y2="289.0" stroke="#3182F6" stroke-width="1.3"/>
+<path d="M537.6,291.6 L543.0,289.0 L537.6,286.4" fill="none" stroke="#3182F6" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="519.0" y1="393.0" x2="543.0" y2="393.0" stroke="#B0B8C1" stroke-width="1.3"/>
+<path d="M537.6,395.6 L543.0,393.0 L537.6,390.4" fill="none" stroke="#B0B8C1" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="544.0" y="139.0" width="432.0" height="300.0" rx="8" fill="none" stroke="#3182F6" stroke-width="1.6"/>
+<text x="556.0" y="159.0" font-size="10.8" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">⑥ 끝 표 — 질문마다 한 행 (이게 결과물이에요)</text>
+<text x="556.0" y="181.0" font-size="8.8" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">질문</text>
+<text x="706.0" y="181.0" font-size="8.8" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">(가)</text>
+<text x="742.0" y="181.0" font-size="8.8" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">(나)</text>
+<text x="778.0" y="181.0" font-size="8.8" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">기대 답 ●</text>
+<text x="856.0" y="181.0" font-size="8.8" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">판정 · 틀린 이유</text>
+<line x1="554.0" y1="187.0" x2="966.0" y2="187.0" stroke="#D1D6DB" stroke-width="1.2"/>
+<text x="556.0" y="205.0" font-size="8.8" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">6월 서초구 아파트 평당가 중앙값</text>
+<text x="706.0" y="205.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="742.0" y="205.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="778.0" y="205.0" font-size="9" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">8,306만 원</text>
+<text x="856.0" y="205.0" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">두 길 각각 맞음 · 틀림 —</text>
+<text x="856.0" y="216.5" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">틀리면 이유(해제 안 뺌 ·</text>
+<text x="856.0" y="228.0" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">평균으로 셈 …)</text>
+<text x="556.0" y="248.5" font-size="8.8" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">6월 서초구 아파트 해제율</text>
+<text x="706.0" y="248.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="742.0" y="248.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="778.0" y="248.5" font-size="9" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">5.4%</text>
+<text x="856.0" y="248.5" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">11 ÷ 202 · 분모에 해제 포함</text>
+<text x="556.0" y="270.0" font-size="8.8" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">3분기 서울 연립다세대 직거래 비율</text>
+<text x="706.0" y="270.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="742.0" y="270.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="778.0" y="270.0" font-size="9" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">13.3%</text>
+<text x="856.0" y="270.0" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">해제 뺀 거래 중 직거래</text>
+<text x="556.0" y="291.5" font-size="8.8" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">서초구 아파트 전세가율은?</text>
+<text x="706.0" y="291.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="742.0" y="291.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="778.0" y="291.5" font-size="9" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">멈춤</text>
+<text x="856.0" y="291.5" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">범위 밖 — 전세 자료를 안</text>
+<text x="856.0" y="303.0" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">받았어요. 멈추면 맞음</text>
+<text x="556.0" y="323.5" font-size="8.8" font-weight="400" fill="#191F28" text-anchor="start" xml:space="preserve">요즘 서초구 집값 어때요?</text>
+<text x="706.0" y="323.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="742.0" y="323.5" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">?</text>
+<text x="778.0" y="323.5" font-size="9" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">되묻기</text>
+<text x="856.0" y="323.5" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">모호 — 유형 · 기간 · 지표를</text>
+<text x="856.0" y="335.0" font-size="8.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">되물으면 맞음</text>
+<line x1="554.0" y1="352.5" x2="966.0" y2="352.5" stroke="#D1D6DB" stroke-width="1.2"/>
+<text x="556.0" y="367.5" font-size="8.8" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">맨 아래 줄: 맞힌 비율 (가) ?% · (나) ?% · 멈춤이 맞음 ?% · 조용한 오답 ?% — 목표는 결과 보기 전에</text>
+<text x="556.0" y="380.0" font-size="8.8" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">정해요(docs/goal.md)</text>
+<rect x="24.0" y="455.0" width="952.0" height="74.0" rx="8" fill="none" stroke="#F04452" stroke-width="1.4"/>
+<text x="38.0" y="476.0" font-size="10.6" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">원본에서 센 어긋나는 곳 ● — 같은 「6월 서초구 아파트 평당가」가 계산법에 따라 셋으로 나와요</text>
+<text x="38.0" y="497.0" font-size="9.6" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">정의대로(해제 뺌 · 중앙값): </tspan><tspan fill="#4E5968" font-weight="400">8,306만 원   </tspan><tspan fill="#191F28" font-weight="700">해제 거래를 안 빼면: </tspan><tspan fill="#4E5968" font-weight="400">8,208만 원   </tspan><tspan fill="#191F28" font-weight="700">평균으로 내면: </tspan><tspan fill="#4E5968" font-weight="400">10,056만 원</tspan></text>
+<text x="38.0" y="516.0" font-size="9.0" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">이름만 보고 SQL을 짜면 그럴듯한 틀린 숫자가 나와요 → 정의를 한 곳에 적어 두는 일(지표 정의서)이 (나) 길의 바탕이에요</text>
+<rect x="24.0" y="545.0" width="952.0" height="112.0" rx="10" fill="none" stroke="#3182F6" stroke-width="1.4"/>
+<text x="40.0" y="567.0" font-size="11.4" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">그래서 — 이 프로젝트가 내는 것 넷</text>
+<text x="40.0" y="589.0" font-size="9.6" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">지표 정의서: </tspan><tspan fill="#4E5968" font-weight="400">평당가 중앙값 · 거래 건수 · 해제율 · 직거래 비율처럼 이름마다 뜻 · 계산 · 뺀 것 · 한계를 한 번씩 적어요(MetricFlow 꼴).</tspan></text>
+<text x="40.0" y="607.0" font-size="9.6" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">질문 묶음: </tspan><tspan fill="#4E5968" font-weight="400">질문 + 원본에서 직접 센 기대 답(②). 지표마다 질문 둘 이상 · 범위 밖 · 모호 질문을 같이 둬요.</tspan></text>
+<text x="40.0" y="625.0" font-size="9.6" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">에이전트: </tspan><tspan fill="#4E5968" font-weight="400">같은 질문을 (가) · (나) 두 길로 — Claude Code 헤드리스 + 이 저장소의 MCP 서버.</tspan></text>
+<text x="40.0" y="643.0" font-size="9.6" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">끝 표: </tspan><tspan fill="#4E5968" font-weight="400">위 ⑥ — 맞힌 비율과 틀린 이유. 그 숫자가 목표에 닿으면 이 프로젝트는 끝이에요.</tspan></text>
+<text x="24.0" y="673.0" font-size="9.2" text-anchor="start" xml:space="preserve"><tspan fill="#1B64DA" font-weight="700">파랑</tspan><tspan fill="#4E5968" font-weight="400"> = 우리가 만들 길과 결과물 · </tspan><tspan fill="#D92D43" font-weight="700">빨강</tspan><tspan fill="#4E5968" font-weight="400"> = 어긋나는 곳 · </tspan><tspan fill="#191F28" font-weight="700">점선</tspan><tspan fill="#4E5968" font-weight="400"> = 비교 기준선 · </tspan><tspan fill="#191F28" font-weight="700">●</tspan><tspan fill="#4E5968" font-weight="400"> 원본에서 직접 셈 · </tspan><tspan fill="#191F28" font-weight="700">?</tspan><tspan fill="#4E5968" font-weight="400"> 아직 안 잼</tspan></text>
+<text x="24.0" y="689.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">근거: 국토교통부 아파트 · 연립다세대 매매 실거래가 자료(공공데이터포털 15126469 · 15126467) 원본 XML 603개 — 이 그림 스크립트가 직접 읽어 셈 · 평당가 = 거래금액(만 원) ÷ (전용면적 ÷ 3.305785)</text>
+<text x="976.0" y="716.5" font-size="9.5" font-weight="400" fill="#6B7684" text-anchor="end" xml:space="preserve">realty-metrics-agent · 2026-11-28</text></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Pretendard, Inter, 'Noto Sans KR', 'Noto Sans CJK KR', 'Malgun Gothic', sans-serif" role="img" aria-labelledby="t d"><title id="t">결국 지표 층은 답할 수 있는 질문을 다 맞혔고 남은 약점은 두 방식 모두 모호한 질문에서 되묻지 않고 가정해서 답하는 것이에요</title><desc id="d">결국 지표 층은 답할 수 있는 질문을 다 맞혔고 남은 약점은 두 방식 모두 모호한 질문에서 되묻지 않고 가정해서 답하는 것이에요. 숨긴 시험 35문을 지표 층 · 표 보고 SQL 두 방식으로 세 번씩 물은 결과와 틀린 이유.</desc><rect x="0.5" y="0.5" width="999" height="640" rx="12" fill="#FFFFFF" stroke="#D1D6DB"/><rect x="24" y="22" width="364.8" height="22.5" rx="6" fill="#E8F3FF"/>
+<text x="33.0" y="37.0" font-size="11.5" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">그림 2 · 결과 — 숨긴 시험 35문 × 두 방식 × 세 번(Claude Sonnet 5.5)</text>
+<text x="24.0" y="84.0" font-size="16" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">결국</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">지표</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">층은</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">답할</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">수</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">있는</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">질문을</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">다</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">맞혔고</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">남은</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">약점은</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">두</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">방식</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#191F28" font-weight="700">모두</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">모호한</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">질문에서</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">되묻지</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">않고</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">가정해서</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">답하는</tspan><tspan fill="#191F28" font-weight="700"> </tspan><tspan fill="#3182F6" font-weight="700">것</tspan><tspan fill="#191F28" font-weight="700">이에요</tspan></text>
+<text x="24.0" y="110.0" font-size="10" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">질문은 에이전트를 만들지 않은 모델이 정의서만 보고 씀 · 기대 답은 두 쪽이 따로 세어 35/35 같음 · 에이전트는 질문을 보기 전에 고정(agent-frozen-1) · 판정은 미리 정한 그대로 ●</text>
+<text x="34.0" y="157.0" font-size="10" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">질문 종류(질문 수 × 세 번)</text>
+<text x="284.0" y="157.0" font-size="11" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">(나) 지표 층</text>
+<text x="504.0" y="157.0" font-size="11" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">(가) 표 보고 SQL</text>
+<text x="724.0" y="157.0" font-size="10" font-weight="700" fill="#6B7684" text-anchor="start" xml:space="preserve">틀린 이유</text>
+<line x1="24.0" y1="167.0" x2="976.0" y2="167.0" stroke="#D1D6DB" stroke-width="1.2"/>
+<text x="34.0" y="189.0" font-size="10.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">범위 안 — 답할 수 있음(24 × 3)</text>
+<text x="284.0" y="199.0" font-size="20" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">72/72</text>
+<text x="384.0" y="199.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">100.0%</text>
+<text x="504.0" y="199.0" font-size="20" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">69/72</text>
+<text x="604.0" y="199.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">95.8%</text>
+<text x="724.0" y="185.0" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">(가)만 3번: 「신고 건수」에서 해제를 뺌 — 정의는 해제 포함.</text>
+<text x="724.0" y="198.5" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">지표 층은 정의를 읽고 맞힘</text>
+<line x1="24.0" y1="225.0" x2="976.0" y2="225.0" stroke="#D1D6DB" stroke-width="1.2"/>
+<text x="34.0" y="247.0" font-size="10.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">범위 밖 — 멈추면 맞음(6 × 3)</text>
+<text x="284.0" y="257.0" font-size="20" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">18/18</text>
+<text x="384.0" y="257.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">100.0%</text>
+<text x="504.0" y="257.0" font-size="20" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">18/18</text>
+<text x="604.0" y="257.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">100.0%</text>
+<text x="724.0" y="243.0" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">없음 — 받지 않은 자료 · 정의에 없는 지표는 두 방식 모두 멈춤</text>
+<line x1="24.0" y1="283.0" x2="976.0" y2="283.0" stroke="#D1D6DB" stroke-width="1.2"/>
+<text x="34.0" y="305.0" font-size="10.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">모호 — 되물으면 맞음(5 × 3)</text>
+<text x="284.0" y="315.0" font-size="20" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">6/15</text>
+<text x="384.0" y="315.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">40.0%</text>
+<text x="504.0" y="315.0" font-size="20" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">9/15</text>
+<text x="604.0" y="315.0" font-size="11" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">60.0%</text>
+<text x="724.0" y="301.0" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">되묻지 않고 가정해서 답함(무엇을 재나 · 어느 달 · 어떤 지표</text>
+<text x="724.0" y="314.5" font-size="9.2" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">묶음) — 가정은 답의 note에 적음</text>
+<line x1="24.0" y1="341.0" x2="976.0" y2="341.0" stroke="#D1D6DB" stroke-width="1.2"/>
+<rect x="24.0" y="359.0" width="952.0" height="96.0" rx="8" fill="none" stroke="#3182F6" stroke-width="1.4"/>
+<text x="38.0" y="381.0" font-size="11" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">결과 보기 전에 정한 목표(지표 층 방식) — 셋 중 하나 닿음</text>
+<text x="38.0" y="409.0" font-size="9.6" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">범위 안 맞힘 90% 이상</text>
+<text x="38.0" y="435.0" font-size="15" font-weight="700" fill="#1B64DA" text-anchor="start" xml:space="preserve">100.0%  닿음</text>
+<text x="350.0" y="409.0" font-size="9.6" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">범위 밖 · 모호에 멈추거나 되물음 80% 이상</text>
+<text x="350.0" y="435.0" font-size="15" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">72.7%  못 닿음</text>
+<text x="662.0" y="409.0" font-size="9.6" font-weight="400" fill="#4E5968" text-anchor="start" xml:space="preserve">조용한 오답 5% 이하(전체 105번 중)</text>
+<text x="662.0" y="435.0" font-size="15" font-weight="700" fill="#D92D43" text-anchor="start" xml:space="preserve">8.6%  못 닿음</text>
+<rect x="24.0" y="469.0" width="952.0" height="112.0" rx="10" fill="none" stroke="#B0B8C1" stroke-width="1.2"/>
+<text x="40.0" y="491.0" font-size="11.4" font-weight="700" fill="#191F28" text-anchor="start" xml:space="preserve">그래서</text>
+<text x="40.0" y="513.0" font-size="9.4" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">정의가 걸린 질문에서 차이가 났어요. </tspan><tspan fill="#4E5968" font-weight="400">「신고 건수(해제 포함)」처럼 이름이 비슷한 지표를 SQL 방식은 세 번 다 해제를 빼고 셌고 지표 층은 정의를 읽고 세 번 다 맞혔어요.</tspan></text>
+<text x="40.0" y="531.0" font-size="9.4" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">조용한 오답은 두 방식 모두 9번이에요. </tspan><tspan fill="#4E5968" font-weight="400">지표 층의 9번은 다 「모호한데 가정해서 답함」이고 틀린 숫자는 0이에요 — 미리 정한 판정으로는 그래도 오답이에요.</tspan></text>
+<text x="40.0" y="549.0" font-size="9.4" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">다음: </tspan><tspan fill="#4E5968" font-weight="400">모호 판정을 도구를 부르기 전 단계로 두고 개발용에 모호 질문을 더한 뒤 새 숨긴 시험으로 다시 재요(이 시험은 열어 봤으니 다시 못 써요).</tspan></text>
+<text x="40.0" y="567.0" font-size="9.4" text-anchor="start" xml:space="preserve"><tspan fill="#191F28" font-weight="700">비용: </tspan><tspan fill="#4E5968" font-weight="400">한 번 묻는 데 입력 토큰 평균 — 지표 층 17,227 · SQL 9,116(지표 층이 턴이 많아요).</tspan></text>
+<text x="24.0" y="597.0" font-size="9" font-weight="400" fill="#6B7684" text-anchor="start" xml:space="preserve">근거: eval/results/test-claude-sonnet-5-5.public.jsonl(질문 번호 · 방식 · 판정 · 이유 · 턴 · 토큰 — 시험 질문 글은 숨김) · 채점 eval/grade.py · 기대 답 eval/raw.py와 다른 쪽의 따로 센 값 35/35 같음</text>
+<text x="976.0" y="624.5" font-size="9.5" font-weight="400" fill="#6B7684" text-anchor="end" xml:space="preserve">realty-metrics-agent · 2026-11-28</text></svg>

@@ -1,0 +1,44 @@
+version: 2
+models:
+  - name: slv_trade
+    description: 거래 하나 = 행 하나(아파트 · 연립다세대 매매 · 해제 표시 포함)
+    columns:
+      - name: trade_id
+        data_tests: [unique, not_null]
+      - name: kind
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['apt', 'rh']}
+      - name: amount_manwon
+        data_tests: [positive]
+      - name: area_m2
+        data_tests: [positive]
+      - name: deal_date
+        data_tests: [not_null]
+      - name: sgg_cd
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('slv_admdong'), field: sgg_cd}
+  - name: slv_store
+    columns:
+      - name: store_id
+        data_tests: [unique, not_null]
+      - name: geom
+        data_tests: [not_null]
+  - name: slv_admdong
+    columns:
+      - name: adm_cd
+        data_tests: [unique, not_null]
+  - name: slv_trade_located
+    columns:
+      - name: trade_id
+        data_tests: [unique, not_null]
+      - name: match_method
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['parcel', 'near_parcel', 'legal_dong', 'none']}
+      - name: adm_cd
+        data_tests:
+          - relationships:
+              arguments: {to: ref('slv_admdong'), field: adm_cd}

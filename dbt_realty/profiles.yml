@@ -1,0 +1,22 @@
+realty:
+  # local = 파이프라인을 짓는 쪽(postgres) · agent = 에이전트의 지표 질의(읽기 전용 agent_ro)
+  target: "{{ env_var('DBT_TARGET', 'local') }}"
+  outputs:
+    local:
+      type: postgres
+      host: 127.0.0.1
+      port: 5434
+      user: postgres
+      password: "{{ env_var('REALTY_PG_PASSWORD', '') }}"
+      dbname: realty
+      schema: public
+      threads: 4
+    agent:
+      type: postgres
+      host: 127.0.0.1
+      port: 5434
+      user: agent_ro
+      password: "{{ env_var('REALTY_AGENT_PASSWORD', '') }}"
+      dbname: realty
+      schema: gold
+      threads: 1

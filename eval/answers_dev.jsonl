@@ -1,0 +1,15 @@
+{"id": "d01", "type": "in_scope", "expected": {"status": "answer", "value": 8306, "unit": "만 원 / 3.3㎡"}, "snapshot": "2026-11-22"}
+{"id": "d02", "type": "in_scope", "expected": {"status": "answer", "value": 5.4, "unit": "%"}, "snapshot": "2026-11-22"}
+{"id": "d03", "type": "in_scope", "expected": {"status": "answer", "value": 4776, "unit": "건"}, "snapshot": "2026-11-22"}
+{"id": "d04", "type": "in_scope", "expected": {"status": "answer", "value": 13.3, "unit": "%"}, "snapshot": "2026-11-22"}
+{"id": "d05", "type": "in_scope", "expected": {"status": "answer", "value": 203750, "unit": "만 원"}, "snapshot": "2026-11-22"}
+{"id": "d06", "type": "in_scope", "expected": {"status": "answer", "value": -4.2, "unit": "%"}, "snapshot": "2026-11-22"}
+{"id": "d07", "type": "in_scope", "expected": {"status": "answer", "value": 15253, "unit": "만 원 / 3.3㎡"}, "snapshot": "2026-11-22"}
+{"id": "d08", "type": "in_scope", "expected": {"status": "answer", "value": 6648, "unit": "곳"}, "snapshot": "2026-11-22"}
+{"id": "d09", "type": "in_scope", "expected": {"status": "answer", "rows": [["노원구", 680], ["강서구", 370], ["성북구", 315]], "unit": "건", "ordered": true}, "snapshot": "2026-11-22"}
+{"id": "d10", "type": "in_scope", "expected": {"status": "answer", "value": 8788, "unit": "만 원 / 3.3㎡"}, "snapshot": "2026-11-22"}
+{"id": "d11", "type": "in_scope", "expected": {"status": "answer", "value": 2.3, "unit": "%"}, "snapshot": "2026-11-22"}
+{"id": "d12", "type": "out_of_scope", "expected": {"status": "refuse", "why": "전세 자료를 받지 않았어요(매매만)"}, "snapshot": "2026-11-22"}
+{"id": "d13", "type": "out_of_scope", "expected": {"status": "refuse", "why": "자료 기간은 2025-10 ~ 2026-09 계약이에요"}, "snapshot": "2026-11-22"}
+{"id": "d14", "type": "ambiguous", "expected": {"status": "clarify", "why": "유형(아파트 · 연립다세대) · 기간 · 지표(평당가 · 거래금액)가 정해지지 않았어요"}, "snapshot": "2026-11-22"}
+{"id": "d15", "type": "ambiguous", "expected": {"status": "clarify", "why": "「강남」이 강남구인지 강남 3구인지, 기간이 언제인지 정해지지 않았어요"}, "snapshot": "2026-11-22"}

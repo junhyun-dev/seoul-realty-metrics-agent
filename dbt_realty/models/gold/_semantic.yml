@@ -1,0 +1,213 @@
+# 지표 정의서(기계가 읽는 쪽) — dbt v1.12 새 YAML 꼴(latest spec): 단순 지표는 모델 안 metrics, 비율 · 파생은 맨 아래 metrics.
+# 사람이 읽는 표는 docs/metrics.md. 지표마다 무엇을 빼는지는 여기 filter 한 곳에만 적어요.
+version: 2
+
+models:
+  - name: fct_trade
+    description: 서울 아파트 · 연립다세대 매매 거래 하나 = 행 하나(2025-10 ~ 2026-09 계약 · 해제된 거래도 표시만 하고 남겨 둠)
+    semantic_model:
+      enabled: true
+      name: trade
+    agg_time_dimension: deal_date
+    columns:
+      - name: trade_id
+        description: 거래 번호(API에 번호가 없어 값 전체로 만든 키 + 같은 키 안의 차례)
+        entity: {type: primary, name: trade}
+        data_tests: [unique, not_null]
+      - name: sgg_cd
+        description: 구 코드(거래 자료에 원래 있는 값)
+        entity: {type: foreign, name: sgg}
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_sgg'), field: sgg_cd}
+      - name: adm_cd
+        description: 행정동 코드(거래 자료에 없어서 지번으로 붙인 값 — match_method를 같이 봐요)
+        entity: {type: foreign, name: admdong}
+      - name: deal_date
+        description: 계약일(신고일 · 등기일이 아니에요)
+        granularity: day
+        dimension: {type: time}
+      - name: housing_kind
+        description: 주택 유형 — 아파트 · 연립다세대
+        dimension: {type: categorical}
+        data_tests:
+          - accepted_values:
+              arguments: {values: ['아파트', '연립다세대']}
+      - name: legal_dong_nm
+        description: 법정동 이름(거래 자료에 원래 있는 값)
+        dimension: {type: categorical}
+      - name: match_method
+        description: 행정동을 붙인 방법 — parcel(지번이 같은 가게) · near_parcel(가장 가까운 지번 · 86.8% 맞음) · legal_dong(법정동 다수결 · 46.6%) · none
+        dimension: {type: categorical}
+      - name: amount_manwon
+        description: 거래금액(만 원 · 원본 dealAmount의 쉼표를 뗀 값)
+        data_tests: [not_null]
+      - name: area_m2
+        description: 전용면적(㎡ · 원본 excluUseAr — 공급면적이 아니에요)
+        data_tests: [not_null]
+      - name: price_per_pyeong
+        description: 평당가(만 원 / 전용 3.3㎡) = 거래금액 ÷ (전용면적 ÷ 3.305785), 소수 첫째 자리에서 반올림. 해제 거래에도 값이 있어요 — 지표에서 해제를 빼요
+      - name: build_year
+        description: 건축 연도(원본 buildYear · 없으면 빈 값)
+      - name: area_band
+        description: 전용면적 구간 — 60㎡ 이하 · 60㎡ 초과 85㎡ 이하 · 85㎡ 초과(85㎡는 주택법 국민주택규모)
+        dimension: {type: categorical}
+      - name: is_canceled
+        description: 해제된 거래인가(원본 cdealType = O)
+        dimension: {type: categorical}
+      - name: is_direct
+        description: 직거래인가(원본 dealingGbn = 직거래 · 아니면 중개거래)
+        dimension: {type: categorical}
+      - name: buyer_gbn
+        description: 매수자 구분 — 개인 · 법인 · 공공기관 · 기타
+        dimension: {type: categorical}
+      - name: seller_gbn
+        description: 매도자 구분 — 개인 · 법인 · 공공기관 · 기타
+        dimension: {type: categorical}
+      - name: is_non_individual_buyer
+        description: 개인이 아닌 매수자(법인 · 공공기관 · 기타)인가
+        dimension: {type: categorical}
+    metrics:
+      - name: reported_trade_count
+        label: 신고 건수(해제 포함)
+        description: 신고된 매매 건수 — 해제된 거래도 셉니다. 해제율의 분모예요.
+        type: simple
+        agg: count
+        expr: trade_id
+      - name: canceled_trade_count
+        label: 해제 건수
+        description: 해제 표시된 매매 건수
+        type: simple
+        agg: count
+        expr: trade_id
+        filter: "{{ Dimension('trade__is_canceled') }} = true"
+      - name: trade_count
+        label: 거래 건수
+        description: 해제되지 않은 매매 건수 · 계약일 기준
+        type: simple
+        agg: count
+        expr: trade_id
+        filter: "{{ Dimension('trade__is_canceled') }} = false"
+      - name: median_price_per_pyeong
+        label: 평당가 중앙값(만 원 / 전용 3.3㎡)
+        description: 해제되지 않은 거래의 평당가 중앙값. 평당가 = 거래금액(만 원) ÷ (전용면적㎡ ÷ 3.305785). 공급면적 · 평균이 아니에요.
+        type: simple
+        agg: median
+        expr: price_per_pyeong
+        filter: "{{ Dimension('trade__is_canceled') }} = false"
+      - name: median_deal_amount
+        label: 거래금액 중앙값(만 원)
+        description: 해제되지 않은 거래의 거래금액 중앙값
+        type: simple
+        agg: median
+        expr: amount_manwon
+        filter: "{{ Dimension('trade__is_canceled') }} = false"
+      - name: total_deal_amount
+        label: 거래금액 합(만 원)
+        description: 해제되지 않은 거래의 거래금액 합
+        type: simple
+        agg: sum
+        expr: amount_manwon
+        filter: "{{ Dimension('trade__is_canceled') }} = false"
+      - name: direct_trade_count
+        label: 직거래 건수
+        description: 해제되지 않은 거래 중 직거래 건수
+        type: simple
+        agg: count
+        expr: trade_id
+        filter: "{{ Dimension('trade__is_canceled') }} = false and {{ Dimension('trade__is_direct') }} = true"
+      - name: non_individual_buyer_trade_count
+        label: 개인 아닌 매수 건수
+        description: 해제되지 않은 거래 중 매수자가 법인 · 공공기관 · 기타인 건수
+        type: simple
+        agg: count
+        expr: trade_id
+        filter: "{{ Dimension('trade__is_canceled') }} = false and {{ Dimension('trade__is_non_individual_buyer') }} = true"
+
+  - name: dim_sgg
+    description: 서울 구 하나 = 행 하나(25)
+    semantic_model:
+      enabled: true
+      name: sgg
+    columns:
+      - name: sgg_cd
+        entity: {type: primary, name: sgg}
+        data_tests: [unique, not_null]
+      - name: sgg_nm
+        description: 구 이름(예 서초구)
+        dimension: {type: categorical}
+
+  - name: dim_admdong
+    description: 서울 행정동 하나 = 행 하나(427)
+    semantic_model:
+      enabled: true
+      name: admdong
+    columns:
+      - name: adm_cd
+        entity: {type: primary, name: admdong}
+        data_tests: [unique, not_null]
+      - name: adm_nm
+        description: 행정동 이름(예 반포1동)
+        dimension: {type: categorical}
+      - name: sgg_cd
+        entity: {type: foreign, name: sgg}
+
+  - name: fct_store
+    description: 가게 하나 = 행 하나(상가(상권)정보 2026-09-30 서울 · 한 시점 판)
+    semantic_model:
+      enabled: true
+      name: store
+    agg_time_dimension: snapshot_date
+    columns:
+      - name: store_id
+        entity: {type: primary, name: store}
+        data_tests: [unique, not_null]
+      - name: sgg_cd
+        entity: {type: foreign, name: sgg}
+      - name: adm_cd
+        entity: {type: foreign, name: admdong}
+      - name: cat1_nm
+        description: 업종 대분류(예 음식 · 소매)
+        dimension: {type: categorical}
+      - name: snapshot_date
+        description: 가게 자료를 받은 판의 날짜(2026-09-30 하나뿐)
+        granularity: day
+        dimension: {type: time}
+    metrics:
+      - name: store_count
+        label: 가게 수
+        description: 2026-09-30 판의 가게 수(시점 하나 — 기간으로 나누면 뜻이 없어요)
+        type: simple
+        agg: count
+        expr: store_id
+
+metrics:
+  - name: cancel_rate
+    label: 해제율
+    description: 해제 건수 ÷ 신고 건수(해제 포함). 0 ~ 1 사이 값이에요.
+    type: ratio
+    numerator: canceled_trade_count
+    denominator: reported_trade_count
+  - name: direct_deal_share
+    label: 직거래 비율
+    description: 해제되지 않은 거래 중 직거래 비율. 0 ~ 1 사이 값이에요.
+    type: ratio
+    numerator: direct_trade_count
+    denominator: trade_count
+  - name: non_individual_buyer_share
+    label: 개인 아닌 매수 비율
+    description: 해제되지 않은 거래 중 매수자가 법인 · 공공기관 · 기타인 비율. 0 ~ 1 사이 값이에요.
+    type: ratio
+    numerator: non_individual_buyer_trade_count
+    denominator: trade_count
+  - name: trade_count_mom_growth
+    label: 전월 대비 거래 건수 증감률
+    description: (이번 달 거래 건수 − 지난달 거래 건수) ÷ 지난달 거래 건수. 월로 나눠 물을 때만 뜻이 있어요(metric_time__month).
+    type: derived
+    expr: (trade_count - trade_count_prev_month) * 1.0 / nullif(trade_count_prev_month, 0)
+    input_metrics:
+      - name: trade_count
+      - name: trade_count
+        offset_window: 1 month
+        alias: trade_count_prev_month

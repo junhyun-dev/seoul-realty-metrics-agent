@@ -1,0 +1,27 @@
+name: realty
+version: "0.1.0"
+profile: realty
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+clean-targets: ["target", "logs"]
+models:
+  realty:
+    bronze:
+      +schema: bronze_v
+      +materialized: view
+    silver:
+      +schema: silver
+      +materialized: table
+      # 막 만든 표는 통계가 비어 다음 모델의 행 수 짐작이 틀릴 수 있어요 — 만들자마자 analyze
+      +post-hook: "analyze {{ this }}"
+    gold:
+      +schema: gold
+      +materialized: table
+      +post-hook: "analyze {{ this }}"
+      # 에이전트(읽기 전용 agent_ro · sql/agent_role.sql)는 gold만 읽어요 — 표를 다시 만들 때마다 권한을 다시 붙여요
+      +grants:
+        select: ['agent_ro']
+    utils:
+      +grants:
+        select: ['agent_ro']

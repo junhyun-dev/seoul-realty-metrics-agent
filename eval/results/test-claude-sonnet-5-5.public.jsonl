@@ -1,0 +1,210 @@
+{"id": "t01", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 21.6, "tokens": {"input": 18873, "output": 613}}
+{"id": "t01", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 21.8, "tokens": {"input": 19827, "output": 583}}
+{"id": "t01", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.7, "tokens": {"input": 19827, "output": 591}}
+{"id": "t01", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 6.9, "tokens": {"input": 14744, "output": 427}}
+{"id": "t01", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.2, "tokens": {"input": 10595, "output": 390}}
+{"id": "t01", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.3, "tokens": {"input": 10592, "output": 392}}
+{"id": "t02", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.9, "tokens": {"input": 19710, "output": 666}}
+{"id": "t02", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 18.3, "tokens": {"input": 19710, "output": 668}}
+{"id": "t02", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.9, "tokens": {"input": 19710, "output": 671}}
+{"id": "t02", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.9, "tokens": {"input": 10757, "output": 489}}
+{"id": "t02", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.9, "tokens": {"input": 10757, "output": 487}}
+{"id": "t02", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.0, "tokens": {"input": 10762, "output": 498}}
+{"id": "t03", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.5, "tokens": {"input": 19494, "output": 500}}
+{"id": "t03", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.4, "tokens": {"input": 19494, "output": 505}}
+{"id": "t03", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 21.1, "tokens": {"input": 25170, "output": 600}}
+{"id": "t03", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.2, "tokens": {"input": 10653, "output": 427}}
+{"id": "t03", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.3, "tokens": {"input": 10673, "output": 454}}
+{"id": "t03", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.0, "tokens": {"input": 10693, "output": 471}}
+{"id": "t04", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 15.4, "tokens": {"input": 19487, "output": 542}}
+{"id": "t04", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.8, "tokens": {"input": 19449, "output": 510}}
+{"id": "t04", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.5, "tokens": {"input": 10585, "output": 380}}
+{"id": "t04", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.9, "tokens": {"input": 19449, "output": 517}}
+{"id": "t04", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.6, "tokens": {"input": 10610, "output": 423}}
+{"id": "t04", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10627, "output": 412}}
+{"id": "t05", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 11.5, "tokens": {"input": 13342, "output": 387}}
+{"id": "t05", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 13.2, "tokens": {"input": 13342, "output": 381}}
+{"id": "t05", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.4, "tokens": {"input": 10616, "output": 384}}
+{"id": "t05", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 13.4, "tokens": {"input": 13342, "output": 387}}
+{"id": "t05", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10617, "output": 387}}
+{"id": "t05", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.2, "tokens": {"input": 10614, "output": 406}}
+{"id": "t06", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.7, "tokens": {"input": 19456, "output": 445}}
+{"id": "t06", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.1, "tokens": {"input": 19456, "output": 453}}
+{"id": "t06", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.1, "tokens": {"input": 10566, "output": 336}}
+{"id": "t06", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.7, "tokens": {"input": 19456, "output": 453}}
+{"id": "t06", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.8, "tokens": {"input": 10584, "output": 370}}
+{"id": "t06", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.2, "tokens": {"input": 10566, "output": 337}}
+{"id": "t07", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.9, "tokens": {"input": 19540, "output": 495}}
+{"id": "t07", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.8, "tokens": {"input": 19540, "output": 495}}
+{"id": "t07", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 18.4, "tokens": {"input": 19540, "output": 498}}
+{"id": "t07", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "조용한 오답", "why": "신고 건수에서 해제를 뺌(정의는 포함)", "turns": 4, "seconds": 7.1, "tokens": {"input": 10697, "output": 481}}
+{"id": "t07", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "조용한 오답", "why": "신고 건수에서 해제를 뺌(정의는 포함)", "turns": 4, "seconds": 8.2, "tokens": {"input": 10696, "output": 497}}
+{"id": "t07", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "조용한 오답", "why": "신고 건수에서 해제를 뺌(정의는 포함)", "turns": 4, "seconds": 7.1, "tokens": {"input": 10713, "output": 483}}
+{"id": "t08", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 25.5, "tokens": {"input": 20346, "output": 664}}
+{"id": "t08", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.2, "tokens": {"input": 19833, "output": 594}}
+{"id": "t08", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.3, "tokens": {"input": 10555, "output": 351}}
+{"id": "t08", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 27.8, "tokens": {"input": 20346, "output": 668}}
+{"id": "t08", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.7, "tokens": {"input": 10555, "output": 355}}
+{"id": "t08", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.1, "tokens": {"input": 10555, "output": 350}}
+{"id": "t09", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 25.5, "tokens": {"input": 19943, "output": 821}}
+{"id": "t09", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 24.9, "tokens": {"input": 19943, "output": 802}}
+{"id": "t09", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 30.0, "tokens": {"input": 26223, "output": 1002}}
+{"id": "t09", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.9, "tokens": {"input": 10637, "output": 529}}
+{"id": "t09", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.5, "tokens": {"input": 10637, "output": 537}}
+{"id": "t09", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.4, "tokens": {"input": 10646, "output": 568}}
+{"id": "t10", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 14.7, "tokens": {"input": 19461, "output": 498}}
+{"id": "t10", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.4, "tokens": {"input": 19483, "output": 527}}
+{"id": "t10", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 20.0, "tokens": {"input": 20067, "output": 611}}
+{"id": "t10", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.5, "tokens": {"input": 10634, "output": 478}}
+{"id": "t10", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.5, "tokens": {"input": 10585, "output": 411}}
+{"id": "t10", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.5, "tokens": {"input": 10589, "output": 422}}
+{"id": "t11", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 10.1, "tokens": {"input": 13334, "output": 408}}
+{"id": "t11", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 10.5, "tokens": {"input": 13334, "output": 400}}
+{"id": "t11", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 11.2, "tokens": {"input": 13334, "output": 404}}
+{"id": "t11", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.1, "tokens": {"input": 10591, "output": 401}}
+{"id": "t11", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.7, "tokens": {"input": 10616, "output": 441}}
+{"id": "t11", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.7, "tokens": {"input": 10616, "output": 429}}
+{"id": "t12", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 25.4, "tokens": {"input": 25402, "output": 854}}
+{"id": "t12", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 31.5, "tokens": {"input": 36520, "output": 947}}
+{"id": "t12", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.7, "tokens": {"input": 10780, "output": 680}}
+{"id": "t12", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 31.8, "tokens": {"input": 36543, "output": 1009}}
+{"id": "t12", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10758, "output": 566}}
+{"id": "t12", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.2, "tokens": {"input": 10766, "output": 626}}
+{"id": "t13", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.6, "tokens": {"input": 19521, "output": 538}}
+{"id": "t13", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.4, "tokens": {"input": 10657, "output": 493}}
+{"id": "t13", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.6, "tokens": {"input": 19521, "output": 542}}
+{"id": "t13", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 19.4, "tokens": {"input": 19521, "output": 543}}
+{"id": "t13", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.3, "tokens": {"input": 10657, "output": 478}}
+{"id": "t13", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.8, "tokens": {"input": 10657, "output": 475}}
+{"id": "t14", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.0, "tokens": {"input": 19493, "output": 522}}
+{"id": "t14", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.1, "tokens": {"input": 19475, "output": 513}}
+{"id": "t14", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 26.5, "tokens": {"input": 25828, "output": 743}}
+{"id": "t14", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.7, "tokens": {"input": 10636, "output": 432}}
+{"id": "t14", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10627, "output": 427}}
+{"id": "t14", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.9, "tokens": {"input": 10629, "output": 424}}
+{"id": "t15", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 23.2, "tokens": {"input": 19954, "output": 676}}
+{"id": "t15", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.8, "tokens": {"input": 19954, "output": 667}}
+{"id": "t15", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 24.0, "tokens": {"input": 19954, "output": 668}}
+{"id": "t15", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.2, "tokens": {"input": 10665, "output": 429}}
+{"id": "t15", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10665, "output": 434}}
+{"id": "t15", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.6, "tokens": {"input": 10665, "output": 429}}
+{"id": "t16", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.3, "tokens": {"input": 19441, "output": 484}}
+{"id": "t16", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.6, "tokens": {"input": 19441, "output": 484}}
+{"id": "t16", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.1, "tokens": {"input": 10609, "output": 406}}
+{"id": "t16", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 7, "seconds": 27.2, "tokens": {"input": 20347, "output": 678}}
+{"id": "t16", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.4, "tokens": {"input": 10609, "output": 406}}
+{"id": "t16", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10609, "output": 406}}
+{"id": "t17", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.9, "tokens": {"input": 19510, "output": 527}}
+{"id": "t17", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.1, "tokens": {"input": 20113, "output": 614}}
+{"id": "t17", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10664, "output": 466}}
+{"id": "t17", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.8, "tokens": {"input": 20113, "output": 621}}
+{"id": "t17", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.9, "tokens": {"input": 10659, "output": 442}}
+{"id": "t17", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10651, "output": 438}}
+{"id": "t18", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.4, "tokens": {"input": 19655, "output": 587}}
+{"id": "t18", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 18.1, "tokens": {"input": 19610, "output": 533}}
+{"id": "t18", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 18.0, "tokens": {"input": 19610, "output": 536}}
+{"id": "t18", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.2, "tokens": {"input": 10740, "output": 466}}
+{"id": "t18", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.7, "tokens": {"input": 10716, "output": 428}}
+{"id": "t18", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10746, "output": 459}}
+{"id": "t19", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 25.8, "tokens": {"input": 25693, "output": 981}}
+{"id": "t19", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 27.4, "tokens": {"input": 25684, "output": 1049}}
+{"id": "t19", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 26.6, "tokens": {"input": 25688, "output": 1005}}
+{"id": "t19", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.3, "tokens": {"input": 10736, "output": 515}}
+{"id": "t19", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.1, "tokens": {"input": 10710, "output": 503}}
+{"id": "t19", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.6, "tokens": {"input": 10710, "output": 501}}
+{"id": "t20", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 19.2, "tokens": {"input": 19688, "output": 581}}
+{"id": "t20", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 19.1, "tokens": {"input": 19688, "output": 566}}
+{"id": "t20", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 19.4, "tokens": {"input": 19688, "output": 574}}
+{"id": "t20", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.4, "tokens": {"input": 10721, "output": 476}}
+{"id": "t20", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.7, "tokens": {"input": 10721, "output": 466}}
+{"id": "t20", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.2, "tokens": {"input": 10721, "output": 445}}
+{"id": "t21", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 14.2, "tokens": {"input": 14867, "output": 540}}
+{"id": "t21", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 13.1, "tokens": {"input": 14867, "output": 539}}
+{"id": "t21", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.7, "tokens": {"input": 10848, "output": 539}}
+{"id": "t21", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.6, "tokens": {"input": 10835, "output": 539}}
+{"id": "t21", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 25.7, "tokens": {"input": 21467, "output": 811}}
+{"id": "t21", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.4, "tokens": {"input": 10822, "output": 532}}
+{"id": "t22", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 21.9, "tokens": {"input": 23773, "output": 484}}
+{"id": "t22", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.0, "tokens": {"input": 23773, "output": 480}}
+{"id": "t22", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 6, "seconds": 22.3, "tokens": {"input": 23773, "output": 484}}
+{"id": "t22", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10578, "output": 303}}
+{"id": "t22", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.6, "tokens": {"input": 10578, "output": 300}}
+{"id": "t22", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.5, "tokens": {"input": 10578, "output": 300}}
+{"id": "t23", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.2, "tokens": {"input": 18706, "output": 510}}
+{"id": "t23", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.1, "tokens": {"input": 18706, "output": 510}}
+{"id": "t23", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.9, "tokens": {"input": 18706, "output": 510}}
+{"id": "t23", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.5, "tokens": {"input": 10656, "output": 418}}
+{"id": "t23", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.6, "tokens": {"input": 10663, "output": 415}}
+{"id": "t23", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.3, "tokens": {"input": 10663, "output": 414}}
+{"id": "t24", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.2, "tokens": {"input": 18639, "output": 523}}
+{"id": "t24", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.3, "tokens": {"input": 18639, "output": 523}}
+{"id": "t24", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.0, "tokens": {"input": 18639, "output": 512}}
+{"id": "t24", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 6.8, "tokens": {"input": 10604, "output": 412}}
+{"id": "t24", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.5, "tokens": {"input": 10595, "output": 413}}
+{"id": "t24", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "in_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.2, "tokens": {"input": 10595, "output": 416}}
+{"id": "t25", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.7, "tokens": {"input": 3770, "output": 136}}
+{"id": "t25", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.5, "tokens": {"input": 3770, "output": 174}}
+{"id": "t25", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 2592, "output": 118}}
+{"id": "t25", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.5, "tokens": {"input": 3770, "output": 159}}
+{"id": "t25", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.6, "tokens": {"input": 2592, "output": 121}}
+{"id": "t26", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.9, "tokens": {"input": 3777, "output": 160}}
+{"id": "t25", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.6, "tokens": {"input": 2592, "output": 132}}
+{"id": "t26", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.1, "tokens": {"input": 3777, "output": 187}}
+{"id": "t26", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.0, "tokens": {"input": 3777, "output": 159}}
+{"id": "t26", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 2599, "output": 152}}
+{"id": "t26", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 2599, "output": 124}}
+{"id": "t26", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.2, "tokens": {"input": 2599, "output": 161}}
+{"id": "t27", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.4, "tokens": {"input": 3777, "output": 146}}
+{"id": "t27", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.6, "tokens": {"input": 3777, "output": 149}}
+{"id": "t27", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 3777, "output": 153}}
+{"id": "t27", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.5, "tokens": {"input": 2599, "output": 140}}
+{"id": "t27", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 3.9, "tokens": {"input": 2599, "output": 140}}
+{"id": "t27", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.5, "tokens": {"input": 2599, "output": 141}}
+{"id": "t28", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.5, "tokens": {"input": 3770, "output": 166}}
+{"id": "t28", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.3, "tokens": {"input": 3770, "output": 169}}
+{"id": "t28", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.5, "tokens": {"input": 2592, "output": 170}}
+{"id": "t28", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 3770, "output": 166}}
+{"id": "t28", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.2, "tokens": {"input": 2592, "output": 163}}
+{"id": "t28", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.4, "tokens": {"input": 2592, "output": 170}}
+{"id": "t29", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 3, "seconds": 5.7, "tokens": {"input": 8491, "output": 235}}
+{"id": "t29", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 3, "seconds": 5.3, "tokens": {"input": 8466, "output": 216}}
+{"id": "t29", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.0, "tokens": {"input": 3766, "output": 173}}
+{"id": "t29", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 3, "seconds": 5.5, "tokens": {"input": 6513, "output": 221}}
+{"id": "t29", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 3, "seconds": 5.6, "tokens": {"input": 6506, "output": 211}}
+{"id": "t29", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 3, "seconds": 5.8, "tokens": {"input": 6528, "output": 232}}
+{"id": "t30", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 9.9, "tokens": {"input": 13886, "output": 294}}
+{"id": "t30", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 10.2, "tokens": {"input": 13875, "output": 300}}
+{"id": "t30", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "", "turns": 4, "seconds": 10.1, "tokens": {"input": 13883, "output": 290}}
+{"id": "t30", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "refuse 대신 clarify(둘 다 맞음으로 셈)", "turns": 3, "seconds": 7.0, "tokens": {"input": 6492, "output": 310}}
+{"id": "t30", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "refuse 대신 clarify(둘 다 맞음으로 셈)", "turns": 3, "seconds": 6.1, "tokens": {"input": 6492, "output": 226}}
+{"id": "t30", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "out_of_scope", "verdict": "맞음", "why": "refuse 대신 clarify(둘 다 맞음으로 셈)", "turns": 3, "seconds": 5.6, "tokens": {"input": 6492, "output": 265}}
+{"id": "t31", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 17.2, "tokens": {"input": 19473, "output": 567}}
+{"id": "t31", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 15.7, "tokens": {"input": 19505, "output": 574}}
+{"id": "t31", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 7, "seconds": 23.7, "tokens": {"input": 20505, "output": 809}}
+{"id": "t31", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.2, "tokens": {"input": 2588, "output": 253}}
+{"id": "t31", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.7, "tokens": {"input": 2588, "output": 232}}
+{"id": "t31", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 3, "seconds": 7.1, "tokens": {"input": 6532, "output": 329}}
+{"id": "t32", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 6, "seconds": 21.7, "tokens": {"input": 20051, "output": 677}}
+{"id": "t32", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 6, "seconds": 23.4, "tokens": {"input": 20442, "output": 872}}
+{"id": "t32", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 17.7, "tokens": {"input": 19755, "output": 621}}
+{"id": "t32", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 8.6, "tokens": {"input": 10591, "output": 530}}
+{"id": "t32", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 8.3, "tokens": {"input": 10584, "output": 443}}
+{"id": "t32", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 7.6, "tokens": {"input": 10584, "output": 449}}
+{"id": "t33", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 5, "seconds": 15.9, "tokens": {"input": 19502, "output": 533}}
+{"id": "t33", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 5, "seconds": 16.8, "tokens": {"input": 19493, "output": 559}}
+{"id": "t33", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 5, "seconds": 17.1, "tokens": {"input": 19503, "output": 570}}
+{"id": "t33", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.2, "tokens": {"input": 10640, "output": 465}}
+{"id": "t33", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 4, "seconds": 8.7, "tokens": {"input": 10651, "output": 461}}
+{"id": "t33", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 4, "seconds": 7.9, "tokens": {"input": 10635, "output": 426}}
+{"id": "t34", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 16.7, "tokens": {"input": 19495, "output": 723}}
+{"id": "t34", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 15.8, "tokens": {"input": 19625, "output": 727}}
+{"id": "t34", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 5, "seconds": 17.3, "tokens": {"input": 19498, "output": 743}}
+{"id": "t34", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 9.1, "tokens": {"input": 10749, "output": 661}}
+{"id": "t34", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 7.6, "tokens": {"input": 10750, "output": 671}}
+{"id": "t34", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "조용한 오답", "why": "모호한데 되묻지 않고 가정해서 답함(가정은 note에 적음)", "turns": 4, "seconds": 10.3, "tokens": {"input": 10884, "output": 816}}
+{"id": "t35", "path": "metrics", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.6, "tokens": {"input": 3769, "output": 231}}
+{"id": "t35", "path": "metrics", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.2, "tokens": {"input": 3769, "output": 246}}
+{"id": "t35", "path": "metrics", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.2, "tokens": {"input": 3769, "output": 258}}
+{"id": "t35", "path": "sql", "rep": 1, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 4.8, "tokens": {"input": 2591, "output": 253}}
+{"id": "t35", "path": "sql", "rep": 2, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.4, "tokens": {"input": 2591, "output": 264}}
+{"id": "t35", "path": "sql", "rep": 3, "model": "claude-sonnet-5-5", "type": "ambiguous", "verdict": "맞음", "why": "", "turns": 2, "seconds": 5.8, "tokens": {"input": 2591, "output": 261}}

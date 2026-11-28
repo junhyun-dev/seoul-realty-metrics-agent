@@ -1,0 +1,7 @@
+version: 2
+models:
+  - name: gld_admdong_price
+    description: 서울 행정동마다 평당가 중앙값 · 거래 수 · 가게 수(지도 한 장의 바탕)
+    columns:
+      - name: adm_cd
+        data_tests: [unique, not_null]

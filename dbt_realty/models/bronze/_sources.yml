@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: bronze
+    description: 받은 파일을 고치지 않고 올린 표(load_bronze.sql이 넣음)
+    tables:
+      - name: rtms_raw
+        description: 실거래가 API 응답 XML — 파일 하나(종류 · 구 · 달 · 쪽) = 행 하나
+        loaded_at_field: loaded_at
+        freshness:
+          warn_after: {count: 35, period: day}
+          error_after: {count: 60, period: day}
+      - name: store
+        description: 소상공인시장진흥공단 상가(상권)정보 서울 2026-09 CSV(칸 39개 글자 그대로)
+      - name: admdong
+        description: 행정동 경계(vuski/admdongkor 2026-10-01 · CC BY 4.0) — 다각형 하나 = 행 하나
