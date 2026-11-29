@@ -42,7 +42,7 @@
 |---|---|---|
 | 받기 | 공공데이터포털 실거래가 API 응답 XML을 고치지 않고 파일로 → PostgreSQL bronze 표 | `ingest/` · `sql/load_bronze.sql` |
 | 바꾸기 · 계산(dbt) | bronze(XML 펼침) → silver(형 바꾸기 · 해제 표시 · 행정동 붙이기) → gold(거래 · 가게 사실 표, 구 · 행정동 차원 표) · 모델마다 시험 | `dbt_realty/models/` · `dbt_realty/tests/` |
-| 지표 층 | MetricFlow · dbt v1.12 새 YAML 꼴 — 지표 11개 · 차원 열 남짓 | [`_semantic.yml`](dbt_realty/models/gold/_semantic.yml) · 사람이 읽는 표 [docs/metrics.md](docs/metrics.md) |
+| 지표 층 | MetricFlow · dbt v1.12 새 YAML 꼴 — 지표 13개(그중 직거래 건수 · 개인 아닌 매수 건수 둘은 비율을 만드는 건수라 사람이 읽는 표에는 11개) · 차원 열 남짓 | [`_semantic.yml`](dbt_realty/models/gold/_semantic.yml) · 사람이 읽는 표 [docs/metrics.md](docs/metrics.md) |
 | 에이전트 | Claude Code 헤드리스(`claude -p`) — 기본 도구는 끄고 이 저장소의 MCP 서버만 · 마지막 답은 JSON 꼴 | `agent/` |
 | 평가 | 질문 묶음 · 원본 직접 셈 기대 답 · 기계 채점(틀린 이유를 다른 정의로 센 값과 비교해 짐작) | `eval/` |
 | 흐름 | Airflow DAG `realty_seoul` — 받기 → 적재 → `dbt build` → 지도 | `dags/` |
